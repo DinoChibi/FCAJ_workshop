@@ -1,0 +1,30 @@
+---
+title: "Blog 2"
+date: 2026-11-28
+weight: 2
+chapter: false
+pre: " <b> 3.2. </b> "
+---
+
+# [Amazon Bedrock Guardrails]
+
+&emsp; **Post link:** [https://www.facebook.com/groups/awsstudygroupfcj/permalink/2352694998828792/?mibextid=wwXIfr&rdid=4CPqNTkqFDgPnXgd](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2352694998828792/?mibextid=wwXIfr&rdid=4CPqNTkqFDgPnXgd)
+
+&emsp; **Published on:** [11/28/2026]
+
+&emsp; **Topic / AWS service:** [Amazon Bedrock Guardrails – GenAI Application Safety]
+
+### Summary
+
+[The article introduces Amazon Bedrock Guardrails, a configurable safety layer that protects GenAI applications from harmful content, prompt injection, sensitive information leakage, and hallucinations. It is designed for developers who want to build safer and more reliable AI applications.]
+
+### Key points
+
+* [Six Safeguards: Content Filters, Denied Topics, Word Filters, Sensitive Information Filters, Contextual Grounding Checks, and Automated Reasoning Checks.]
+* [Key Benefits: Protects multiple applications and models, detects prompt attacks, filters sensitive information, and checks response accuracy.]
+* [New Features in 2026: Cross-account Safeguards, InvokeGuardrailChecks API, and AgentCore Policy integration.]
+* [Getting Started: Start with content filters, test using Bedrock Playground, adjust protection thresholds, and use Guardrail Trace to investigate blocked requests.]
+
+### Illustration
+
+![Screenshot of the post](/images/3-BlogsPosted/blog2.png)
